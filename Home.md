@@ -1,6 +1,7 @@
 # Welcome to the Grid'5000 LabClass Courses!
 
-- [Session 24-jan](https://codimd.math.cnrs.fr/s/2sAxhR36w#)
-<!--
 - [Session 24-jan](https://github.com/ls2n-dev/g5k-training/tree/main/2021-01-24)
+
+<!--
+- [Session 24-jan](https://codimd.math.cnrs.fr/s/2sAxhR36w#)
 -->
